@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERWOOD — a survival game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0c120e;
+    min-height: 100%;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 0;
+  }
+  #game {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    max-width: 96vw;
+    max-height: 82vh;
+    background: #1d2f22;
+    border: 3px solid #c9a35c;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+    image-rendering: auto;
+    cursor: crosshair;
+  }
+  .foot {
+    color: #b8a67e;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+  }
+  .foot b { color: #f2e6c8; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div class="foot"><b>EMBERWOOD</b> — gather by day, keep the fire lit by night, survive until dawn of Day 3. &nbsp;WASD move · Click chop / mine / pick / attack · E interact · C craft · Space dodge-roll</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
